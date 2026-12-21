@@ -23,7 +23,7 @@ bun add github:tscircuit/jlcpcb-manufacturing-specs
 - `JlcToleranceMap`: partial map of `PcbBoard` tolerance keys to numeric values
 - `jlcPanelRules`: panelization rules (mouse bites, breakaway tabs, board spacing, tooling edges)
 - `jlcBgaRules`: BGA pad requirements in millimeters
-- `jlcFlexThicknesses`: flex PCB (FPC) finished thicknesses in millimeters
+- `jlcFlexRules`: flex PCB (FPC) thickness rules in millimeters
 
 ## Usage
 
@@ -63,9 +63,9 @@ are 0.07 or 0.11 mm for 1 layer and 0.11, 0.12 or 0.2 mm for 2 layers. 4-layer
 flex is 0.2 to 0.45 mm. These exclude stiffeners.
 
 ```ts
-import { jlcFlexThicknesses } from "@tscircuit/jlcpcb-manufacturing-specs"
+import { jlcFlexRules } from "@tscircuit/jlcpcb-manufacturing-specs"
 
-const thickness = jlcFlexThicknesses.standard_two_layer_thickness // 0.11 mm
+const thickness = jlcFlexRules.default_flex_thickness // 0.11 mm
 ```
 
 ## Soldermask over copper
