@@ -1,12 +1,14 @@
 import { expect, test } from "bun:test"
 import { jlcFlexRules } from "../index"
 
-test("jlcFlexRules matches JLCPCB's published FPC thicknesses", () => {
+test("jlcFlexRules has a default flex thickness for each layer count", () => {
   expect(jlcFlexRules).toMatchInlineSnapshot(`
     {
-      "default_flex_thickness": 0.11,
-      "max_flex_thickness": 0.45,
-      "min_flex_thickness": 0.07,
+      "default_thickness_by_num_layers": {
+        "1": 0.11,
+        "2": 0.11,
+        "4": 0.2,
+      },
     }
   `)
 })

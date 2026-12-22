@@ -65,7 +65,7 @@ flex is 0.2 to 0.45 mm. These exclude stiffeners.
 ```ts
 import { jlcFlexRules } from "@tscircuit/jlcpcb-manufacturing-specs"
 
-const thickness = jlcFlexRules.default_flex_thickness // 0.11 mm
+const thickness = jlcFlexRules.default_thickness_by_num_layers[4] // 0.2 mm
 ```
 
 ## Soldermask over copper
